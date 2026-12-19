@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+coral_reef_app/.venv/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local Hugging Face download metadata cache
+.cache/
+coral_reef_app/mprnet/.cache/
+
+# Local runtime prediction logs & OS files
+coral_reef_app/prediction_history.json
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="#04293A" stroke="url(#badgeGrad)" stroke-width="4"/>
+  <path d="M44,92 L44,64 C44,53 32,48 31,37 C30,31 37,30 39,36 C41,44 47,48 51,54 L52,32 C52,25 60,25 60,32 L60,52 C65,45 72,42 75,33 C77,27 83,29 81,36 C78,47 69,55 68,66 L68,92 Z" fill="url(#badgeGrad)"/>
+  <circle cx="79" cy="24" r="3" fill="#99F6E4" opacity="0.85"/>
+  <circle cx="40" cy="24" r="2.5" fill="#99F6E4" opacity="0.7"/>
+  <path d="M22,90 Q41,83 60,90 T98,90" fill="none" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+</svg>
